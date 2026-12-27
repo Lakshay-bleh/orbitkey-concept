@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Shh: unofficial Orbitkey concept by Lakshay Jain (not affiliated)</title>
+<meta name="description" content="Unofficial concept by Lakshay Jain, not affiliated with Orbitkey. A very loud web page about a very quiet product.">
+<meta name="theme-color" content="#211c86">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shh. An unofficial Orbitkey concept by Lakshay Jain">
+<meta property="og:description" content="Hundreds of keys, one strip of leather, then silence. Not affiliated with Orbitkey, design proposal only.">
+<meta property="og:url" content="https://lakshay-bleh.github.io/orbitkey-concept/">
+<meta property="og:image" content="https://lakshay-bleh.github.io/orbitkey-concept/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A strip of stitched leather sweeping across a mess of keys and leaving them in perfect rows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff3a1d'/%3E%3Cpath d='M16 4a7 7 0 0 0-3 13.300V28l3 2 3-2v-2l-2-1.500 2-1.500-2-1.500 2-1.500v-2.700A7 7 0 0 0 16 4zm0 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="./fonts/dela.woff2">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<p class="banner">Unofficial concept by Lakshay Jain, not affiliated with Orbitkey</p>
+<header class="top"><a class="name" href="#pocket" data-s="0">Orbitkey</a><nav><a class="live-only" href="#shake" data-s="4.7">Shake them</a><a class="live-only" href="#hush" data-s="10.8">Make it stop</a><button id="snd" class="live-only" aria-pressed="false">Sound on</button></nav></header>
+<canvas id="gl" aria-hidden="true"></canvas>
+<main>
+<section id="pocket" style="--w:#211c86;--i:#fff">
+  <h1 class="word">Jangle</h1>
+  <div class="cap low" data-in="-1" data-out=".55"><p><b>This is your pocket.</b> Every step. All day.</p></div>
+</section>
+<section id="shh" style="--w:#ff3a1d;--i:#fff">
+  <h2 class="word">Shh.</h2>
+  <img class="still-only" src="./still-flood.webp" width="900" height="506" loading="lazy" alt="Hundreds of keys burying the word Shh">
+  <div class="cap low" data-in="1.72" data-out="2.3"><p><b>We asked nicely.</b></p></div>
+</section>
+<section id="shake" class="live-only" style="--w:#ffc400;--i:#170d2b">
+  <div class="cap side" data-in="4.15" data-out="5.5"><h2>Be rude.</h2><p id="how">Grab the ring. Shake it like it’s 2 am and you’re locked out.</p><p class="score" aria-live="polite"><b id="nb">0</b> <span id="nbt">neighbours awake</span></p></div>
+</section>
+<section id="lock" style="--w:#1737ff;--i:#fff">
+  <h2 class="word">No. No. Also no.</h2>
+  <img class="still-only" src="./still-lock.webp" width="900" height="506" loading="lazy" alt="A door lock with a cross face refusing a key">
+  <div class="cap low" data-in="6.02" data-out="6.36"><p><b>One of these is the front door.</b></p></div>
+  <div class="cap low" data-in="7.98" data-out="8.36"><p><b>It was the first one.</b> You had it upside down.</p></div>
+</section>
+<section id="quote" style="--w:#ff2a8a;--i:#170d2b">
+  <div class="cap tag" data-in="9.12" data-out="9.75"><blockquote>“In 2013, we were frustrated with messy and noisy keys – so we did something about it.”</blockquote><p><a href="https://www.orbitkey.com/pages/about" rel="noopener">Orbitkey, About us</a></p></div>
+</section>
+<section id="hush" style="--w:#7fd4ff;--i:#170d2b">
+  <h2 class="word still-only">Hear that?</h2>
+  <img class="still-only" src="./still-band.webp" width="900" height="506" loading="lazy" alt="A strip of stitched leather sweeps across a mess of keys and leaves them in perfect rows">
+  <div class="cap low big" data-in="10.62" data-out="11.32"><h2 class="live-only">Hear that?</h2><p><b>Exactly.</b> <span class="live-only" id="point">Point at them. They’ve started listening.</span></p></div>
+</section>
+<section id="neat" style="--w:#c3f01e;--i:#170d2b">
+  <h2 class="word">Neat.</h2>
+  <div class="cap links" data-in="12.25" data-out="13.02">
+    <a data-t="0" href="https://www.orbitkey.com/products/orbitkey-2-0-leather" rel="noopener">Key Organizer Leather</a>
+    <a data-t="1" href="https://www.orbitkey.com/products/key-organiser-pro" rel="noopener">Key Organizer Pro</a>
+    <a data-t="2" href="https://www.orbitkey.com/products/multi-tool-v2" rel="noopener">Multi-Tool v2</a>
+    <a data-t="3" href="https://www.orbitkey.com/products/ring-v2" rel="noopener">Quick Release Ring</a>
+    <a data-t="4" href="https://www.orbitkey.com/products/universal-tracker" rel="noopener">Universal Tracker</a>
+  </div>
+</section>
+<section id="home" style="--w:#ff9ccf;--i:#170d2b">
+  <h2 class="word">You’re home.</h2>
+  <div class="cap low end" data-in="13.95" data-out="99"><p><b>First key. First try.</b> <a href="https://www.orbitkey.com/" rel="noopener">The quiet ones are at orbitkey.com</a></p></div>
+</section>
+</main>
+<footer>
+  <p>Unofficial concept by Lakshay Jain, not affiliated with Orbitkey. Design proposal only: nothing is sold or collected here. Orbitkey and its product names belong to their owner. Every key, lock and strap is an original 3D drawing, not a picture of their products.</p>
+  <p>The quote and product names come from <a href="https://www.orbitkey.com/pages/about" rel="noopener">orbitkey.com</a>.<br>Design: <a href="mailto:jlakshay05@gmail.com">jlakshay05@gmail.com</a></p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
